@@ -120,7 +120,7 @@ Du må få over janhanvold og janhanvold.dat, fortune trenger både teksten og i
 
 ```
 sudo cp ~/janhanvold ~/janhanvold.dat /usr/share/games/fortunes/
-```
+
 
 
 
