@@ -113,7 +113,7 @@ lrwxrwxrwx 1 root root     10 Mar  1  2026 literature.u8 -\> literature
 -rw-r--r-- 1 root root    540 Mar  1  2026 riddles.dat  
 lrwxrwxrwx 1 root root      7 Mar  1  2026 riddles.u8 -\> riddles  
 
-```
+
 
 Du må få over janhanvold og janhanvold.dat, fortune trenger både teksten og indeksen for å funke. bruk cp:
 
