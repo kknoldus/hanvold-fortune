@@ -121,13 +121,13 @@ Du må få over janhanvold og janhanvold.dat, fortune trenger både teksten og i
 ```
 sudo cp ~/janhanvold ~/janhanvold.dat /usr/share/games/fortunes/
 
-
+```
 
 
 5: **Test:** skriv `fortune janhanvold` flere ganger for å bekrefte at det funker:
 
 
-```
+
 $ fortune janhanvold  
 Spesielt etter at jeg døde og kom tilbake til livet i 2023, og har levd med nyresvikt og andre komplikasjoner, ser jeg fremover og tror at det beste ligger foran meg.  
 -- Jan Kaleb Hanvold  
